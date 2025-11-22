@@ -1,0 +1,21 @@
+using UnityEngine;
+using TMPro;
+
+public class ScoreManager : MonoBehaviour
+{
+    public static ScoreManager instance;
+    int score = 0;
+
+    public TextMeshProUGUI scoreText;
+
+    void Awake()
+    {
+        instance = this;
+    }
+
+    public void AddPoint()
+    {
+        score++;
+        scoreText.text = "Score: " + score;
+    }
+}
